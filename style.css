@@ -1,0 +1,259 @@
+/* style.css */
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:#fff7fb;
+  font-family:Poppins;
+  color:#333;
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  position:sticky;
+  top:0;
+  background:white;
+  z-index:1000;
+}
+
+.logo{
+  width:90px;
+  height:90px;
+  border-radius:50%;
+  overflow:hidden;
+  border:3px solid #f8c1d9;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:white;
+  flex-shrink:0;
+}
+
+.logo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+nav{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:40px;
+  flex:1;
+}
+
+nav a{
+  text-decoration:none;
+  color:#d81b60;
+  font-weight:500;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#8a1240;
+}
+
+/* HERO */
+
+.hero{
+  text-align:center;
+  padding:160px 20px;
+}
+
+h1{
+  font-size:4rem;
+  color:#d81b60;
+  font-family:"Playfair Display";
+}
+
+.hero p{
+  font-size:1.2rem;
+}
+
+/* SECTIONS */
+
+.section{
+  padding:130px 20px;
+  text-align:center;
+}
+
+/* GRANDS TITRES */
+
+h2{
+  font-size:2.7rem;
+  margin-bottom:70px;
+  color:#d81b60;
+  font-family:"Playfair Display";
+}
+
+/* TEXTES */
+
+.about-text,
+.contact-text{
+  max-width:700px;
+  margin:auto;
+  line-height:1.8;
+}
+
+/* GRID COLLECTION */
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:25px;
+}
+
+/* CARD */
+
+.card{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+  transition:0.4s;
+}
+
+/* IMAGES */
+
+.card img{
+  width:100%;
+  height:180px; /* 👈 PLUS PETIT */
+  object-fit:cover;
+  transition:0.4s;
+}
+
+/* HOVER */
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card:hover img{
+  transform:scale(1.05);
+}
+
+/* FAQ */
+
+.faq-item{
+  max-width:700px;
+  margin:20px auto;
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* WHATSAPP */
+
+.whatsapp-float{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#25D366;
+  color:white;
+  text-decoration:none;
+  padding:15px 22px;
+  border-radius:40px;
+  font-weight:500;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+  transition:0.3s;
+  z-index:999;
+}
+
+.whatsapp-float:hover{
+  transform:scale(1.05);
+}
+
+/* ANIMATIONS */
+
+.reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s;
+}
+
+.reveal.active{
+  opacity:1;
+  transform:translateY(0);
+}
+
+
+/* BOUTON MODE SOMBRE */
+
+#dark-mode-toggle{
+  background:#d81b60;
+  border:none;
+  color:white;
+  padding:12px 15px;
+  border-radius:50%;
+  cursor:pointer;
+  font-size:1rem;
+  transition:0.3s;
+}
+
+#dark-mode-toggle:hover{
+  transform:scale(1.1);
+}
+
+/* MODE SOMBRE */
+
+body.dark-mode{
+  background:#111;
+  color:white;
+}
+
+/* HEADER */
+
+body.dark-mode header{
+  background:#1a1a1a;
+}
+
+/* TITRES */
+
+body.dark-mode h1,
+body.dark-mode h2{
+  color:#ffb6d9;
+}
+
+/* NAVIGATION */
+
+body.dark-mode nav a{
+  color:#ffb6d9;
+}
+
+/* CARDS */
+
+body.dark-mode .card,
+body.dark-mode .faq-item{
+  background:#1e1e1e;
+  color:white;
+}
+
+/* TEXTE */
+
+body.dark-mode .about-text,
+body.dark-mode .contact-text{
+  color:#eee;
+}
+/* AJOUTE ÇA DANS style.css */
+
+/* TITRES WHY CHOOSE US */
+
+.card h3{
+  color:#d81b60;
+  font-family:"Playfair Display";
+}
+
+/* QUESTIONS FAQ */
+
+.faq-item h3{
+  color:#d81b60;
+  font-family:"Playfair Display";
+}

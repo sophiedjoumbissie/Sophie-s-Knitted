@@ -1,0 +1,96 @@
+<!-- loading.html -->
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Loading...</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  background:linear-gradient(135deg,#d81b60,#f8c1d9);
+  overflow:hidden;
+}
+
+/* BARRE */
+
+.loading-container{
+  width:320px;
+  height:10px;
+  background:rgba(255,255,255,0.3);
+  border-radius:20px;
+  overflow:hidden;
+  margin-bottom:25px;
+}
+
+.loading-bar{
+  width:0%;
+  height:100%;
+  border-radius:20px;
+  background:linear-gradient(90deg,#fff,#ffe08a,#fff);
+  animation:loading 3s forwards;
+}
+
+@keyframes loading{
+
+from{
+  width:0%;
+}
+
+to{
+  width:100%;
+}
+
+}
+
+/* TEXTE */
+
+.loading-text{
+  color:white;
+  font-size:2rem;
+  font-family:"Playfair Display";
+  letter-spacing:2px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="loading-container">
+
+<div class="loading-bar"></div>
+
+</div>
+
+<div class="loading-text">
+
+Sophie’s Knitted
+
+</div>
+
+<script>
+
+setTimeout(() => {
+
+window.location.href = "index.html";
+
+},3000);
+
+</script>
+
+</body>
+</html>
